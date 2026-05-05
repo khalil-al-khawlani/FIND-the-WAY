@@ -1,0 +1,53 @@
+## Unity generated
+/Library/
+/Temp/
+/Obj/
+/Build/
+/Builds/
+/Logs/
+/MemoryCaptures/
+
+# User-specific
+/UserSettings/
+
+# Asset meta data should be tracked
+!Assets/**/*.meta
+
+# Visual Studio / Rider
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# OS generated
+.DS_Store
+Thumbs.db
+
+# Unity auto-generated files
+sysinfo.txt
+MemoryCaptures/
+
+# Gradle
+*.gradle
+
+# Builds
+*.apk
+*.aab
+*.xcodeproj
+
+# StreamingAssets cache
+/Library/ScriptAssemblies/
+
+# Avoid committing large generated audio import files
+*.import
